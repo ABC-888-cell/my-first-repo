@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="一个零依赖的 HTML / CSS / JavaScript 静态起始页" />
+  <title>my-first-repo · 起始页</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top"><span class="dot"></span> my-first-repo</a>
+    <nav class="nav-links">
+      <a href="#features">特性</a>
+      <a href="#about">关于</a>
+      <button id="themeToggle" class="btn-ghost" type="button" aria-label="切换主题">🌙 夜间</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="badge">第一个静态站点</p>
+      <h1>纯 HTML / CSS / JS<br /><span class="grad">无需构建，打开即用</span></h1>
+      <p class="sub">三个文件，零依赖。改完刷新浏览器就能看到变化，适合当作任何新项目的第一块砖。</p>
+      <div class="actions">
+        <a class="btn" href="#features">看看能做什么</a>
+        <button id="counterBtn" class="btn-ghost" type="button">点我 <span id="count">0</span> 次</button>
+      </div>
+      <p class="hint" id="counterHint"></p>
+    </section>
+
+    <section id="features" class="grid">
+      <article class="card" style="--i: 0">
+        <h3>🌗 一键换肤</h3>
+        <p>深浅两套配色由 CSS 变量驱动，主题写在 <code>data-theme</code> 上，切换时全站同步。</p>
+      </article>
+      <article class="card" style="--i: 1">
+        <h3>⏱ 实时时钟</h3>
+        <p>底部的时间每秒刷新一次，演示最简单的 DOM 更新与定时器写法。</p>
+      </article>
+      <article class="card" style="--i: 2">
+        <h3>📱 自适应布局</h3>
+        <p>网格用 <code>auto-fit</code> 自动换行，手机、平板、桌面都不需要额外断点。</p>
+      </article>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>此刻的本地时间</h2>
+      <p class="clock" id="clock">--:--:--</p>
+      <p class="muted">由 script.js 每秒更新；主题选择会记在 localStorage 里，下次打开保持。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> ABC-888-cell</span>
+    <a href="https://github.com/ABC-888-cell/my-first-repo">GitHub 仓库</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
